@@ -1,0 +1,19 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f1f5f9;color:#1e293b}
+.wrap{max-width:760px;margin:auto;padding:34px 18px 50px}
+h1{text-align:center}.sub{text-align:center;color:#64748b;margin:8px 0 24px}
+.card{background:#fff;border-radius:14px;padding:26px;box-shadow:0 8px 24px rgba(0,0,0,.08);margin-bottom:22px}
+label{display:block;font-weight:bold;margin-top:16px}
+input,textarea{width:100%;padding:12px;margin-top:6px;border:1.5px solid #cbd5e1;border-radius:9px;font:inherit}
+input:focus,textarea:focus{outline:none;border-color:#2563eb}
+.error{color:#dc2626;font-size:13px;min-height:17px;margin-top:3px}
+button.send{width:100%;padding:13px;margin-top:16px;border:none;border-radius:9px;background:#2563eb;color:#fff;font-size:16px;font-weight:bold;cursor:pointer}
+button.send:disabled{background:#93c5fd;cursor:wait}
+.msg{padding:13px;border-radius:9px;margin-top:18px;font-weight:bold;text-align:center}
+.msg.ok{background:#dcfce7;color:#166534}.msg.fail{background:#fee2e2;color:#991b1b}
+.msg.demo{background:#fef9c3;color:#854d0e}
+.history-item{border-bottom:1px solid #e2e8f0;padding:12px 0}
+.history-item:last-child{border-bottom:none}
+.badge{display:inline-block;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:bold;background:#e0e7ff;color:#3730a3}
+.small{color:#64748b;font-size:13px}
+.refresh{background:none;border:1.5px solid #2563eb;color:#2563eb;padding:7px 16px;border-radius:18px;font-weight:bold;cursor:pointer;float:right}
